@@ -1,23 +1,11 @@
-<!-- #### Links -->
-- Personal Website: [hanifrev.com](http://hanifrev.com/)
-- LinkedIn: https://www.linkedin.com/in/faishal-hanif7
-<!-- - 📫 E-mail: [hanifrev@gmail.com](mailto:hanifrev@gmail.com) -->
+**Full Stack Engineer building web apps and SaaS products with React, Next.js, TypeScript and Node.js.**
 
-<!-- ![GitHub stats](https://github-readme-stats.vercel.app/api?username=hanifrev&show_icons=true&theme=transparent) -->
-<!--
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hanifrev&hide=html,scss,css&theme=algolia&show_icons=true)](https://github.com/anuraghazra/github-readme-stats) 
-[![GitHub stats](https://github-readme-stats.vercel.app/api/top-langs?username=hanifrev&theme=algolia&show_icons=true)](https://github.com/saifurrahman1193)
-<!--
-**hanifrev/hanifrev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### What I've shipped
+- [ChaseDocs](https://usechasedocs.com): collects client documents for professional firms and checks each one with Claude. About 10 trial users since its October 2026 launch.
+- [QuickDef](https://www.quickdef.app): an AI dictionary Chrome extension with 450+ users.
+- [nextjs-redux-starter](https://github.com/hanifrev/nextjs-redux-starter): a Next.js, TypeScript and Redux Toolkit starter kit.
 
-Here are some ideas to get you started:
+### Day job
+Frontend Developer at Rave Tech, building booking and e-commerce sites for travel agencies. Most of my work is in private repos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://hanifrev.com/#portfolio) · [LinkedIn](https://www.linkedin.com/in/faishal-hanif7)
